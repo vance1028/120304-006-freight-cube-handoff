@@ -1,0 +1,143 @@
+{
+  "portals": [
+    {
+      "id": "m1",
+      "shapes": "front"
+    },
+    {
+      "id": "m2",
+      "shapes": "front-side"
+    }
+  ],
+  "vans": [
+    {
+      "id": "v5",
+      "cube": 25,
+      "maxSide": 8
+    },
+    {
+      "id": "v9",
+      "cube": 20,
+      "maxSide": 9
+    }
+  ],
+  "DIM": [
+    {
+      "id": "m11",
+      "pass": "t4",
+      "portal": "m1",
+      "kind": "footprint",
+      "face": "front",
+      "piece": "wrap7",
+      "bounds": [
+        7,
+        3
+      ],
+      "blocked": true
+    },
+    {
+      "id": "m22",
+      "pass": "t5",
+      "portal": "m2",
+      "kind": "footprint",
+      "face": "side",
+      "piece": "A1",
+      "bounds": [
+        6,
+        2
+      ],
+      "blocked": false
+    }
+  ],
+  "bundles": [
+    {
+      "id": "k1",
+      "kind": "combine",
+      "wrap": "wrap7",
+      "pieces": [
+        "A1",
+        "A2"
+      ],
+      "at": 12
+    },
+    {
+      "id": "k2",
+      "kind": "split",
+      "wrap": "wrap7",
+      "pieces": [
+        "A1",
+        "A2"
+      ],
+      "at": 15
+    }
+  ],
+  "together": [
+    {
+      "customer": "seller-a",
+      "pieces": [
+        "A1",
+        "A2"
+      ]
+    }
+  ],
+  "ship": [
+    {
+      "id": "ph",
+      "kind": "reserved",
+      "van": "v5",
+      "pieces": [
+        "A1",
+        "A2"
+      ],
+      "cube": 10
+    },
+    {
+      "id": "pl",
+      "kind": "put",
+      "van": "v5",
+      "pieces": [
+        "B1"
+      ],
+      "cube": 11
+    },
+    {
+      "id": "pt",
+      "kind": "take",
+      "van": "v5",
+      "pieces": [
+        "B1"
+      ],
+      "cube": 11
+    }
+  ],
+  "transfer": [
+    {
+      "id": "tr5",
+      "kind": "asked",
+      "pieces": [
+        "B1"
+      ],
+      "from": "v5",
+      "to": "v9",
+      "at": 18
+    },
+    {
+      "id": "tr6",
+      "kind": "unloaded",
+      "pieces": [
+        "B1"
+      ],
+      "van": "v5",
+      "at": 19
+    },
+    {
+      "id": "tr7",
+      "kind": "loaded",
+      "pieces": [
+        "B1"
+      ],
+      "van": "v9",
+      "at": 21
+    }
+  ]
+}
